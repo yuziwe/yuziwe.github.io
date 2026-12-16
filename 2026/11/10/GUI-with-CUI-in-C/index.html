@@ -159,7 +159,7 @@
       <div class="post-attach">
         <span class="post-pubtime">
           <i class="iconfont icon-updatetime mr-10" title="更新时间"></i>
-          2026-12-05 10:27:25
+          2026-12-16 15:25:55
         </span>
         
       </div>
@@ -189,7 +189,7 @@
 </ul>
 <h2 id="Environment-setup"><a href="#Environment-setup" class="headerlink" title="Environment setup"></a>Environment setup</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt-get install libx11-dev libglfw-dev libsdl2-dev python3 make gcc git</span><br></pre></td></tr></table></figure>
 
-<h2 id="Get-STB-stuff"><a href="#Get-STB-stuff" class="headerlink" title="Get STB stuff"></a>Get STB stuff</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">git <span class="built_in">clone</span> --depth 1 https://github.com/yappologistic/CUI.git &amp;&amp; <span class="built_in">cd</span> CUI</span><br><span class="line">python -m .venv venv &amp;&amp; <span class="built_in">source</span> .venv/bin/activate.fish</span><br><span class="line">python tools/amalgamate.py</span><br></pre></td></tr></table></figure>
+<h2 id="Get-STB-stuff"><a href="#Get-STB-stuff" class="headerlink" title="Get STB stuff"></a>Get STB stuff</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">git <span class="built_in">clone</span> <span class="attr">--depth</span> 1 https://github.com/yappologistic/CUI.git &amp;&amp; <span class="built_in">cd</span> CUI</span><br><span class="line">python <span class="attr">-m</span> .venv venv &amp;&amp; <span class="built_in">source</span> .venv/bin/activate.fish</span><br><span class="line">python tools/amalgamate.py</span><br></pre></td></tr></table></figure>
 
 <p>You will get three files under <code>build/amalgamation</code> folder.</p>
 <figure class="highlight txt"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">-&gt; ls build/amalgamation/</span><br><span class="line">cui.c  cui.h  cui_single.h</span><br></pre></td></tr></table></figure>
@@ -224,7 +224,7 @@
           <div class="post-attach">
             <span class="post-pubtime">
               <i class="iconfont icon-updatetime mr-10" title="更新时间"></i>
-              2026-12-05 10:27:25
+              2026-12-16 15:25:55
             </span>
             
           </div>

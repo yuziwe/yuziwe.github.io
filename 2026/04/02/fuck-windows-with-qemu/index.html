@@ -159,7 +159,7 @@
       <div class="post-attach">
         <span class="post-pubtime">
           <i class="iconfont icon-updatetime mr-10" title="更新时间"></i>
-          2026-12-05 10:27:25
+          2026-12-16 15:25:55
         </span>
         
       </div>
@@ -168,21 +168,21 @@
 <p>So, let’s do it!</p>
 <h1 id="Prerequisite"><a href="#Prerequisite" class="headerlink" title="Prerequisite"></a>Prerequisite</h1><ol>
 <li><p>qemu-img</p>
- <figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pacman -Sy qemu-img</span><br></pre></td></tr></table></figure>
+ <figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pacman <span class="attr">-Sy</span> qemu-img</span><br></pre></td></tr></table></figure>
 </li>
 <li><p>qemu-full</p>
- <figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pacman -Sy qemu-full</span><br></pre></td></tr></table></figure></li>
+ <figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">pacman <span class="attr">-Sy</span> qemu-full</span><br></pre></td></tr></table></figure></li>
 </ol>
 <h1 id="Start"><a href="#Start" class="headerlink" title="Start"></a>Start</h1><ol>
 <li><p>Create a disk image</p>
- <figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">qemu-img create -f qcow2 win10.qcow2 50G</span><br></pre></td></tr></table></figure>
+ <figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">qemu-img create <span class="attr">-f</span> qcow2 win10.qcow2 50G</span><br></pre></td></tr></table></figure>
 </li>
 <li><p>Get a Windows iso file from official website</p>
 </li>
 <li><p>Get a drive collections from <a target="_blank" rel="noopener" href="https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.285-1/">Fedora</a></p>
 </li>
 <li><p>Boot system</p>
- <figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">./win10.sh -boot d -drive file=win10cd.iso,media=cdrom -drive file=virtio-win.iso,media=cdrom</span><br></pre></td></tr></table></figure>
+ <figure class="highlight sh"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">./win10.sh <span class="attr">-boot</span> d <span class="attr">-drive</span> file=win10cd.iso,media=cdrom <span class="attr">-drive</span> file=virtio-win.iso,media=cdrom</span><br></pre></td></tr></table></figure>
 </li>
 <li><p>GUI installation</p>
 </li>
@@ -215,7 +215,7 @@
           <div class="post-attach">
             <span class="post-pubtime">
               <i class="iconfont icon-updatetime mr-10" title="更新时间"></i>
-              2026-12-05 10:27:25
+              2026-12-16 15:25:55
             </span>
             
           </div>

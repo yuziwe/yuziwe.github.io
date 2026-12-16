@@ -159,7 +159,7 @@
       <div class="post-attach">
         <span class="post-pubtime">
           <i class="iconfont icon-updatetime mr-10" title="更新时间"></i>
-          2026-12-05 10:27:25
+          2026-12-16 15:25:55
         </span>
         
       </div>
@@ -170,11 +170,11 @@
 <ul>
 <li><a target="_blank" rel="noopener" href="https://github.com/riscv-collab/riscv-gnu-toolchain">riscv-gnu-toolchain</a></li>
 </ul>
-<h2 id="Prerequisites"><a href="#Prerequisites" class="headerlink" title="Prerequisites"></a>Prerequisites</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> pacman -Syu curl python3 libmpc mpfr gmp base-devel texinfo gperf patchutils bc zlib expat libslirp</span><br></pre></td></tr></table></figure>
+<h2 id="Prerequisites"><a href="#Prerequisites" class="headerlink" title="Prerequisites"></a>Prerequisites</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> pacman <span class="attr">-Syu</span> curl python3 libmpc mpfr gmp base-devel texinfo gperf patchutils bc zlib expat libslirp</span><br></pre></td></tr></table></figure>
 
-<h2 id="Get-Source"><a href="#Get-Source" class="headerlink" title="Get Source"></a>Get Source</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># clone</span></span><br><span class="line">git <span class="built_in">clone</span> https://github.com/riscv/riscv-gnu-toolchain --depth 1</span><br><span class="line"><span class="comment"># update submodules</span></span><br><span class="line"><span class="comment"># ignore if you missing the `--depth -1` parameter</span></span><br><span class="line">git submodule update --init --recursive</span><br></pre></td></tr></table></figure>
+<h2 id="Get-Source"><a href="#Get-Source" class="headerlink" title="Get Source"></a>Get Source</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># clone</span></span><br><span class="line">git <span class="built_in">clone</span> https://github.com/riscv/riscv-gnu-toolchain <span class="attr">--depth</span> 1</span><br><span class="line"><span class="comment"># update submodules</span></span><br><span class="line"><span class="comment"># ignore if you missing the `--depth -1` parameter</span></span><br><span class="line">git submodule update <span class="attr">--init</span> <span class="attr">--recursive</span></span><br></pre></td></tr></table></figure>
 
-<h2 id="Compile-and-Installation"><a href="#Compile-and-Installation" class="headerlink" title="Compile and Installation"></a>Compile and Installation</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">./configure --prefix=<span class="variable">$HOME</span>/opt/riscv</span><br><span class="line"><span class="comment"># glibc version</span></span><br><span class="line">make linux -j8</span><br><span class="line"><span class="comment"># muslc version</span></span><br><span class="line">make musl -j8</span><br></pre></td></tr></table></figure>
+<h2 id="Compile-and-Installation"><a href="#Compile-and-Installation" class="headerlink" title="Compile and Installation"></a>Compile and Installation</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">./configure <span class="attr">--prefix</span>=<span class="variable">$HOME</span>/opt/riscv</span><br><span class="line"><span class="comment"># glibc version</span></span><br><span class="line">make linux <span class="attr">-j8</span></span><br><span class="line"><span class="comment"># muslc version</span></span><br><span class="line">make musl <span class="attr">-j8</span></span><br></pre></td></tr></table></figure>
 
 <blockquote>
 <p>拆分任务数一定要量力而行，否则会把当前终端模拟器搞崩</p>
@@ -194,7 +194,7 @@
           <div class="post-attach">
             <span class="post-pubtime">
               <i class="iconfont icon-updatetime mr-10" title="更新时间"></i>
-              2026-12-05 10:27:25
+              2026-12-16 15:25:55
             </span>
             
           </div>

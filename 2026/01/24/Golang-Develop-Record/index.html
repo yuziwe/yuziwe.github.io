@@ -159,7 +159,7 @@
       <div class="post-attach">
         <span class="post-pubtime">
           <i class="iconfont icon-updatetime mr-10" title="更新时间"></i>
-          2026-12-05 10:27:25
+          2026-12-16 15:25:55
         </span>
         
       </div>
@@ -171,7 +171,7 @@
 <li><p><code>-C</code>: Switch build root directory, such as <code>make -C ...</code></p>
 </li>
 <li><p><code>-ldflags</code>: Arguments to pass on each go tool invocation</p>
-  <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">CGO_ENABLED=0 go build -ldflags=<span class="string">&quot;-X main.Version=0.0.1 main.BuildTime=2026-01-01 00:00:00 -s -w -extldflags -static&quot;</span> -trimpath</span><br></pre></td></tr></table></figure>
+  <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">CGO_ENABLED=0 go build <span class="attr">-ldflags</span>=<span class="string">&quot;-X main.Version=0.0.1 main.BuildTime=2026-01-01 00:00:00 -s -w -extldflags -static&quot;</span> <span class="attr">-trimpath</span></span><br></pre></td></tr></table></figure>
 
 <ul>
 <li><code>CGO_ENABLED=0</code>: Force disable <code>cgo</code>, which allows Go program to call existing C libraries, statically linked when close it.</li>
@@ -199,7 +199,7 @@
           <div class="post-attach">
             <span class="post-pubtime">
               <i class="iconfont icon-updatetime mr-10" title="更新时间"></i>
-              2026-12-05 10:27:25
+              2026-12-16 15:25:55
             </span>
             
           </div>

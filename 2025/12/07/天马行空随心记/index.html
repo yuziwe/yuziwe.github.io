@@ -159,12 +159,12 @@
       <div class="post-attach">
         <span class="post-pubtime">
           <i class="iconfont icon-updatetime mr-10" title="更新时间"></i>
-          2026-12-05 10:27:25
+          2026-12-16 15:25:55
         </span>
         
       </div>
       <div class="markdown-body">
-        <h2 id="Static-link-warning-with-getaddrinfo"><a href="#Static-link-warning-with-getaddrinfo" class="headerlink" title="Static link warning with getaddrinfo"></a>Static link warning with <code>getaddrinfo</code></h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">// Source - https://stackoverflow.com/q/2725255␍</span><br><span class="line">// Posted by Neeladri Vishweswaran, modified by community. See post <span class="string">&#x27;Timeline&#x27;</span> <span class="keyword">for</span> change <span class="built_in">history</span>␍</span><br><span class="line">// Retrieved 2025-12-07, License - CC BY-SA 4.0␍</span><br><span class="line">␍</span><br><span class="line">warning: Using <span class="string">&#x27;getaddrinfo&#x27;</span> <span class="keyword">in</span> statically linked applications requires at runtime the shared libraries from the glibc version used <span class="keyword">for</span> linking</span><br><span class="line"></span><br><span class="line">gcc -m32 -static -s -O2 -std=c99 -D_POSIX_C_SOURCE=200112L myprogram.c</span><br></pre></td></tr></table></figure>
+        <h2 id="Static-link-warning-with-getaddrinfo"><a href="#Static-link-warning-with-getaddrinfo" class="headerlink" title="Static link warning with getaddrinfo"></a>Static link warning with <code>getaddrinfo</code></h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">// Source - https://stackoverflow.com/q/2725255␍</span><br><span class="line">// Posted by Neeladri Vishweswaran, modified by community. See post <span class="string">&#x27;Timeline&#x27;</span> <span class="keyword">for</span> change <span class="built_in">history</span>␍</span><br><span class="line">// Retrieved 2025-12-07, License - CC BY-SA 4.0␍</span><br><span class="line">␍</span><br><span class="line">warning: Using <span class="string">&#x27;getaddrinfo&#x27;</span> <span class="keyword">in</span> statically linked applications requires at runtime the shared libraries from the glibc version used <span class="keyword">for</span> linking</span><br><span class="line"></span><br><span class="line">gcc <span class="attr">-m32</span> <span class="attr">-static</span> <span class="attr">-s</span> <span class="attr">-O2</span> <span class="attr">-std</span>=c99 <span class="attr">-D_POSIX_C_SOURCE</span>=200112L myprogram.c</span><br></pre></td></tr></table></figure>
 
 <blockquote>
 <p>glibc uses libnss to support a number of different providers for address resolution services. Unfortunately, you cannot statically link libnss, as exactly what providers it loads depends on the local system’s configuration.</p>
@@ -185,7 +185,7 @@
           <div class="post-attach">
             <span class="post-pubtime">
               <i class="iconfont icon-updatetime mr-10" title="更新时间"></i>
-              2026-12-05 10:27:25
+              2026-12-16 15:25:55
             </span>
             
           </div>
